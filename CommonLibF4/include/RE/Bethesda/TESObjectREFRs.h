@@ -1,5 +1,6 @@
 #pragma once
 
+#include "RE/Bethesda/BGSEquipIndex.h"
 #include "RE/Bethesda/BGSInventoryItem.h"
 #include "RE/Bethesda/BSFixedString.h"
 #include "RE/Bethesda/BSSoundHandle.h"
@@ -231,16 +232,6 @@ namespace RE
 	};
 	static_assert(sizeof(SimpleAnimationGraphManagerHolder) == 0x18);
 
-	class BGSEquipIndex
-	{
-	public:
-		~BGSEquipIndex() noexcept {}  // NOLINT(modernize-use-equals-default)
-
-		// members
-		std::uint32_t index;  // 0
-	};
-	static_assert(sizeof(BGSEquipIndex) == 0x4);
-
 	struct SubgraphIdentifier
 	{
 	public:
@@ -440,6 +431,13 @@ namespace RE
 		public BSIntrusiveRefCounted  // 0000
 	{
 	public:
+		void RemoveBipedAmmo()
+		{
+			using func_t = decltype(&BipedAnim::RemoveBipedAmmo);
+			REL::Relocation<func_t> func{ REL::ID(809712) };
+			return func(this);
+		}
+
 		// members
 		NiNode* root;                                                         // 0008
 		BIPOBJECT object[stl::to_underlying(BIPED_OBJECT::kTotal)];           // 0010

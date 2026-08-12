@@ -117,6 +117,13 @@ namespace RE::BGSMod
 			std::uint32_t propertyModCount;     // 14
 		};
 		static_assert(sizeof(Data) == 0x18);
+
+		void Set(const Data& a_data)
+		{
+			using func_t = decltype(&Container::Set);
+			REL::Relocation<func_t> func{ REL::ID(33420) };
+			return func(this, a_data);
+		}
 	};
 	static_assert(sizeof(Container) == 0x10);
 
@@ -175,6 +182,16 @@ namespace RE::BGSMod
 				using func_t = decltype(&Mod::GetData);
 				REL::Relocation<func_t> func{ REL::ID(33658) };
 				return func(this, a_data);
+			}
+
+			void Set(const Data& a_data)
+			{
+				static_cast<Container*>(this)->Set(a_data);
+				targetFormType = *a_data.targetFormType;
+				maxRank = static_cast<std::uint8_t>(a_data.maxRank);
+				lvlsPerTierScaledOffset = static_cast<std::uint8_t>(a_data.lvlsPerTierScaledOffset);
+				optional = a_data.optional;
+				childrenExclusive = a_data.childrenExclusive;
 			}
 
 			TESObjectMISC* GetLooseMod()
