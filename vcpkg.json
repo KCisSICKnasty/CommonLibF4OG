@@ -1,0 +1,21 @@
+{
+  "name": "commonlibf4og",
+  "version-string": "1.0.0",
+  "description": "A CommonLibF4 development template for Fallout 4 1.10.163",
+  "dependencies": [
+    "args",
+    "boost-stl-interfaces",
+    "catch2",
+    "fmt",
+    "frozen",
+    "nowide",
+    "robin-hood-hashing",
+    "rsm-mmio",
+    "spdlog",
+    "srell",
+    "xbyak"
+  ],
+  "vcpkg-configuration": {
+    "overlay-ports": [ "./cmake/ports/" ]
+  }
+}
