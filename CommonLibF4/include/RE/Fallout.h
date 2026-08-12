@@ -143,6 +143,7 @@
 #include "RE/Bethesda/CELLJobs.h"
 #include "RE/Bethesda/CRC.h"
 #include "RE/Bethesda/Calendar.h"
+#include "RE/Bethesda/CombatAI.h"
 #include "RE/Bethesda/CombatFormulas.h"
 #include "RE/Bethesda/Console.h"
 #include "RE/Bethesda/ControlMap.h"

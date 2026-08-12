@@ -5,6 +5,80 @@
 namespace RE
 {
 	class Actor;
+	class BGSAttackData;
+
+	namespace CombatAIFormulas
+	{
+		[[nodiscard]] inline float CalcFlankDistance(Actor* a_actor, Actor* a_target)
+		{
+			using func_t = decltype(&CombatAIFormulas::CalcFlankDistance);
+			REL::Relocation<func_t> func{ REL::ID(626213) };
+			return func(a_actor, a_target);
+		}
+
+		[[nodiscard]] inline float CalcDistractChance(Actor* a_actor, Actor* a_target)
+		{
+			using func_t = decltype(&CombatAIFormulas::CalcDistractChance);
+			REL::Relocation<func_t> func{ REL::ID(1410041) };
+			return func(a_actor, a_target);
+		}
+
+		[[nodiscard]] inline float CalcDistractDistance(Actor* a_actor, Actor* a_target)
+		{
+			using func_t = decltype(&CombatAIFormulas::CalcDistractDistance);
+			REL::Relocation<func_t> func{ REL::ID(1316903) };
+			return func(a_actor, a_target);
+		}
+
+		[[nodiscard]] inline float CalcFlipThrowProbability(Actor* a_actor)
+		{
+			using func_t = decltype(&CombatAIFormulas::CalcFlipThrowProbability);
+			REL::Relocation<func_t> func{ REL::ID(425596) };
+			return func(a_actor);
+		}
+
+		[[nodiscard]] inline std::uint32_t CalcThrowMaxTargets(Actor* a_actor)
+		{
+			using func_t = decltype(&CombatAIFormulas::CalcThrowMaxTargets);
+			REL::Relocation<func_t> func{ REL::ID(771453) };
+			return func(a_actor);
+		}
+
+		[[nodiscard]] inline float CalcCoverFlankChance(Actor* a_actor)
+		{
+			using func_t = decltype(&CombatAIFormulas::CalcCoverFlankChance);
+			REL::Relocation<func_t> func{ REL::ID(488364) };
+			return func(a_actor);
+		}
+
+		[[nodiscard]] inline float CalcMeleeAttackChance(Actor* a_actor, Actor* a_target)
+		{
+			using func_t = decltype(&CombatAIFormulas::CalcMeleeAttackChance);
+			REL::Relocation<func_t> func{ REL::ID(641654) };
+			return func(a_actor, a_target);
+		}
+
+		[[nodiscard]] inline float CalcAttackChance(Actor* a_actor, Actor* a_target, BGSAttackData* a_attackData)
+		{
+			using func_t = decltype(&CombatAIFormulas::CalcAttackChance);
+			REL::Relocation<func_t> func{ REL::ID(972966) };
+			return func(a_actor, a_target, a_attackData);
+		}
+
+		[[nodiscard]] inline float CalcRangedThrowChance(Actor* a_actor)
+		{
+			using func_t = decltype(&CombatAIFormulas::CalcRangedThrowChance);
+			REL::Relocation<func_t> func{ REL::ID(39037) };
+			return func(a_actor);
+		}
+
+		[[nodiscard]] inline float CalcRangedGrenadeThrowChance(Actor* a_actor)
+		{
+			using func_t = decltype(&CombatAIFormulas::CalcRangedGrenadeThrowChance);
+			REL::Relocation<func_t> func{ REL::ID(1355235) };
+			return func(a_actor);
+		}
+	}
 
 	namespace CombatFormulas
 	{
