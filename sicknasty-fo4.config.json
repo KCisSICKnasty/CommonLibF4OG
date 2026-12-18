@@ -1,9 +1,26 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "author": "kcissicknasty",
-  "game": "fo4",
+  "game": "Fallout4",
   "runtime_target": "OG",
   "toolchain_cmake": "F:/Claude/Script Library/LIBnasty/native/sicknasty_toolchain.cmake",
   "zero_comment_standard": true,
-  "outputs_dir": "F:/Claude/Claude outputs"
+  "outputs_dir": "F:/Claude/Claude outputs",
+  "fork_repo": "KCisSICKnasty/CommonLibF4OG",
+  "upstream_branch": "main",
+  "role": "CommonLibF4 Old-Gen runtime library for PipMANderScreen and native F4SE builds",
+  "suite_targets": [
+    "FCOMiC",
+    "Coyote-Tobacco-Chew"
+  ],
+  "read_only_default": true,
+  "env_overrides": {
+    "fo4_root": "LIBNASTY_FO4_ROOT",
+    "mo2_root": "LIBNASTY_MO2_ROOT",
+    "xedit_exe": "LIBNASTY_XEDIT",
+    "papyrus_compiler": "LIBNASTY_PAPYRUS_COMPILER",
+    "outputs_root": "LIBNASTY_OUTPUTS_ROOT",
+    "script_library": "LIBNASTY_SCRIPT_LIBRARY",
+    "duckdb_index": "LIBNASTY_DUCKDB"
+  }
 }
