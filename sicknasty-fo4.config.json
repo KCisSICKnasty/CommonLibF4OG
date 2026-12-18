@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0.0",
+  "author": "kcissicknasty",
+  "game": "fo4",
+  "runtime_target": "OG",
+  "toolchain_cmake": "F:/Claude/Script Library/LIBnasty/native/sicknasty_toolchain.cmake",
+  "zero_comment_standard": true,
+  "outputs_dir": "F:/Claude/Claude outputs"
+}
